@@ -111,7 +111,7 @@ Staffing may also be uploaded wide (`station_id`, then `h08`, `h09`, …). Quali
 - `npm run profile -- route 0` CPU-profiles a slider drag in Chromium and lists the functions with the most self time (view name, then the index of the slider).
 - `npm run screenshots` captures every view at desktop and phone width in light and dark into `screenshots/` and fails on sideways scrolling or console errors.
 - `npm run serve` serves the folder on port 8080.
-- `.github/workflows/ci.yml` runs all of the above on every push.
+- The repository has no CI workflow, so nothing runs these commands automatically. Run them by hand.
 
 ## Decisions and assumptions
 
